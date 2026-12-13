@@ -2,7 +2,7 @@
 
 Data engineer with 3 years at Tata Consultancy Services building Azure data pipelines, and an **MSc in Cloud Computing (Distinction)** from the University of Leicester. I build reliable, efficient data and AI systems, and I care about measuring how far a model's results can be trusted.
 
-📫 spacesure@gmail.com · Leicester, United Kingdom
+📫 spacesure@gmail.com · Milton Keynes, United Kingdom
 
 ## Projects
 
@@ -19,6 +19,6 @@ Each folder has its own README and a notebook that runs in Google Colab.
 
 ## Skills
 
-**Data engineering:** Azure Data Factory · Databricks · Synapse · Delta Lake · PySpark · Kafka · SQL
+**Data Engineering:** Azure Data Factory · Databricks · Synapse · Delta Lake · PySpark · Kafka · SQL
 **Machine learning:** scikit-learn · XGBoost · PyTorch · TensorFlow / Keras · PyMC · SHAP
 **Certifications:** Microsoft Azure Data Engineer Associate (DP-203) · Power BI Data Analyst Associate (PL-300)
