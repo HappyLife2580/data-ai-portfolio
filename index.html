@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasidhar Sure portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a data engineer, with an illustrated data-pipeline hero, project case studies with key results, work experience, skills, education and contact links. Clean ice-blue and deep ink design with a hot pink accent. Also called a CV site, developer portfolio or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f5fa);--soft:light-dark(#3d5964,#9fc2cf);--card:light-dark(#ffffff,#0b3040);--line:light-dark(#b9dbe6,#17465a);--pink:#ff2e7e;--deep:#06222e;--ice:#dff1f7}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);max-width:62ch;margin:0 0 32px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor}
+.btn.solid{background:var(--pink);border-color:var(--pink);color:#fff}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:19px;margin-right:auto}
+nav b i{font-style:normal;color:var(--pink)}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{text-decoration:none;color:var(--soft);font-weight:500;white-space:nowrap;padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+<nav><div class="wrap"><b>Sasidhar Sure<i>.</i></b><div class="links"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--deep);color:var(--ice);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,68px);font-weight:700;color:#fff}
+.hero .role{font-size:clamp(18px,2vw,22px);color:#9fd8ea;margin:14px 0 18px;font-family:"Space Grotesk",sans-serif}
+.hero p{color:#b8d9e4;max-width:52ch;font-size:17px}
+.hero .who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.hero .who img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--pink)}
+.hero .who span{font-size:14px;color:#9fc2cf;line-height:1.4}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .cta .btn:not(.solid){color:#fff}
+.hero .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;max-width:520px}
+.hero .stats div{border-top:2px solid #17465a;padding-top:10px}
+.hero .stats strong{display:block;font:700 clamp(26px,3vw,34px)/1 "Space Grotesk",sans-serif;color:#fff}
+.hero .stats small{color:#9fc2cf;font-size:13px}
+.pipe{width:100%;height:auto}
+.pipe .flow{stroke-dasharray:6 10;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.pipe{order:-1;max-height:340px}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <div class="who"><img src="me.jpg" alt="Sasidhar Sure" width="84" height="84"><span>Milton Keynes, United Kingdom<br>Open to PhD and Data Engineering roles</span></div>
+    <h1>Sasidhar Sure</h1>
+    <div class="role">Data Engineer · MSc Cloud Computing, Distinction</div>
+    <p>I build the pipelines that move, clean and serve data at scale on Azure, and the models that tell you how far their answers can be trusted.</p>
+    <div class="cta"><a class="btn solid" href="#work">See my projects</a><a class="btn" href="https://github.com/HappyLife2580/data-ai-portfolio">GitHub</a><a class="btn" href="https://www.linkedin.com/in/sasidhar-sure-184526390/">LinkedIn</a></div>
+    <div class="stats">
+      <div><strong>3 yrs</strong><small>Azure Data Engineering at TCS</small></div>
+      <div><strong>6</strong><small>end-to-end AI projects</small></div>
+      <div><strong>DP-203</strong><small>Microsoft Azure Data Engineer</small></div>
+    </div>
+  </div>
+  <svg class="pipe" viewBox="0 0 620 520" role="img" aria-label="Illustration of a data pipeline: sources stream through Kafka and Service Bus into a Databricks lakehouse, then Synapse and on to dashboards and machine learning models">
+    <defs>
+      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fb4d6"/><stop offset="1" stop-color="#0d5f7a"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14506a"/><stop offset="1" stop-color="#0b3346"/></linearGradient>
+      <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c98"/><stop offset="1" stop-color="#d81461"/></linearGradient>
+    </defs>
+    <circle cx="470" cy="90" r="150" fill="#0b3346"/><circle cx="470" cy="90" r="96" fill="#0e3c52"/>
+    <g fill="none" stroke-width="3" stroke-linecap="round">
+      <path class="flow" d="M118 92 C190 92 190 178 252 182" stroke="#5fd0ee"/>
+      <path class="flow" d="M118 196 C180 196 200 192 252 192" stroke="#5fd0ee"/>
+      <path class="flow" d="M118 300 C190 300 190 206 252 202" stroke="#5fd0ee"/>
+      <path class="flow" d="M352 192 C392 192 392 286 420 300" stroke="#ff2e7e"/>
+      <path class="flow" d="M500 340 C500 380 470 392 440 404" stroke="#5fd0ee"/>
+      <path class="flow" d="M540 340 C560 384 560 404 566 418" stroke="#5fd0ee"/>
+    </g>
+    <g font-family="Space Grotesk,sans-serif" font-size="14" fill="#dff1f7">
+      <g transform="translate(24 62)"><rect width="94" height="60" rx="10" fill="url(#glass)" stroke="#2a6f8a"/><rect x="12" y="14" width="40" height="6" rx="3" fill="#5fd0ee"/><rect x="12" y="26" width="64" height="6" rx="3" fill="#2a6f8a"/><text x="12" y="52" font-size="12">APIs</text></g>
+      <g transform="translate(24 166)"><rect width="94" height="60" rx="10" fill="url(#glass)" stroke="#2a6f8a"/><ellipse cx="32" cy="20" rx="16" ry="5" fill="#5fd0ee"/><rect x="16" y="20" width="32" height="16" fill="#2a6f8a"/><ellipse cx="32" cy="36" rx="16" ry="5" fill="#2a6f8a"/><text x="12" y="54" font-size="12">Databases</text></g>
+      <g transform="translate(24 270)"><rect width="94" height="60" rx="10" fill="url(#glass)" stroke="#2a6f8a"/><path d="M14 36 l12-14 10 8 12-16 14 22" stroke="#5fd0ee" stroke-width="3" fill="none"/><text x="12" y="54" font-size="12">Sensors</text></g>
+      <g transform="translate(252 140)"><rect width="100" height="104" rx="14" fill="url(#hot)"/><rect x="0" y="80" width="100" height="24" rx="0" fill="#b80f52" opacity=".55"/><text x="50" y="40" text-anchor="middle" font-weight="700" fill="#fff">Kafka</text><text x="50" y="60" text-anchor="middle" font-size="12" fill="#ffe1ec">Service Bus</text><text x="50" y="97" text-anchor="middle" font-size="11" fill="#fff">stream</text></g>
+      <g transform="translate(390 250)">
+        <ellipse cx="96" cy="94" rx="104" ry="18" fill="#041820" opacity=".6"/>
+        <path d="M0 30 L192 30 L192 80 Q96 104 0 80 Z" fill="url(#lake)"/>
+        <ellipse cx="96" cy="30" rx="96" ry="20" fill="#7fe0f5"/>
+        <ellipse cx="96" cy="30" rx="70" ry="12" fill="#bdf0fb" opacity=".6"/>
+        <text x="96" y="64" text-anchor="middle" font-weight="700" fill="#fff">Delta Lake</text>
+        <text x="96" y="82" text-anchor="middle" font-size="12" fill="#dff1f7">Databricks · PySpark</text>
+      </g>
+      <g transform="translate(386 404)"><rect width="104" height="80" rx="12" fill="url(#glass)" stroke="#2a6f8a"/><rect x="14" y="44" width="12" height="22" fill="#5fd0ee"/><rect x="32" y="30" width="12" height="36" fill="#5fd0ee"/><rect x="50" y="38" width="12" height="28" fill="#5fd0ee"/><rect x="68" y="18" width="12" height="48" fill="#ff2e7e"/><text x="14" y="15" font-size="12">Synapse · BI</text></g>
+      <g transform="translate(512 418)"><circle cx="54" cy="40" r="44" fill="url(#glass)" stroke="#2a6f8a"/><g stroke="#5fd0ee" stroke-width="2"><line x1="34" y1="26" x2="54" y2="40"/><line x1="34" y1="54" x2="54" y2="40"/><line x1="54" y1="40" x2="76" y2="30"/><line x1="54" y1="40" x2="76" y2="52"/></g><circle cx="34" cy="26" r="5" fill="#5fd0ee"/><circle cx="34" cy="54" r="5" fill="#5fd0ee"/><circle cx="54" cy="40" r="6" fill="#ff2e7e"/><circle cx="76" cy="30" r="5" fill="#5fd0ee"/><circle cx="76" cy="52" r="5" fill="#5fd0ee"/><text x="54" y="100" text-anchor="middle" font-size="12">ML models</text></g>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#work{background:var(--bg)}
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.proj article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.proj article.big{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--deep);color:var(--ice);border-color:var(--deep)}
+.proj h3{font-size:22px}
+.proj p{margin:0;color:var(--soft)}
+.proj .big p{color:#b8d9e4}
+.proj .num{font:700 clamp(34px,4vw,46px)/1 "Space Grotesk",sans-serif;color:var(--pink)}
+.proj .num small{display:block;font:500 14px/1.4 Inter,sans-serif;color:var(--soft);margin-top:6px}
+.proj .big .num small{color:#9fc2cf}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:light-dark(#e9f6fa,#0e3c52);color:var(--ink)}
+.big .tags span{background:#0e3c52;color:#dff1f7}
+.proj article.wide{grid-column:span 2}
+.proj .go{font-weight:600;color:var(--pink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.cov{display:grid;gap:10px}
+.cov div{display:grid;grid-template-columns:150px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:14px}
+.cov i{display:block;height:12px;border-radius:6px;background:#17465a;overflow:hidden}
+.cov i b{display:block;height:100%;background:#5fd0ee;border-radius:6px}
+.cov div.top i b{background:var(--pink)}
+.cov em{font-style:normal;text-align:right;color:#fff}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.proj article.wide,.proj article.big{grid-column:auto;grid-template-columns:minmax(0,1fr)}.cov div{grid-template-columns:110px minmax(0,1fr) 48px}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>Projects that measure what matters</h2>
+  <p class="lead">Six end-to-end projects, each with its code, write-up and results on GitHub. Results come from held-out test data or repeated simulation.</p>
+  <div class="proj" id="projList"></div>
+</div></section>
+
+<style>
+#experience{background:var(--deep);color:var(--ice)}
+#experience .lead{color:#b8d9e4}
+.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.job h3{font-size:26px;color:#fff}
+.job .meta{color:#9fd8ea;margin-top:8px;font-size:15px}
+.job .meta b{display:block;color:var(--pink);font-weight:600;margin-top:12px}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.job li{padding-left:22px;position:relative;color:#dff1f7}
+.job li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:#5fd0ee}
+.flowline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:28px}
+.flowline span{padding:8px 14px;border-radius:10px;background:#0e3c52;font-family:"Space Grotesk",sans-serif;font-size:15px}
+.flowline span.hot{background:var(--pink);color:#fff}
+.flowline i{width:22px;height:2px;background:#5fd0ee;flex:none}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Production Data Engineering</h2>
+  <p class="lead">Three years building and running Azure pipelines for one of the world's largest pharmacy groups.</p>
+  <div class="job">
+    <div>
+      <h3>Data Engineer</h3>
+      <div class="meta">Tata Consultancy Services, Hyderabad<br>May 2021 – Jun 2024<b>Client: Walgreens Boots Alliance</b></div>
+    </div>
+    <ul>
+      <li>Built an event-driven pipeline from scratch: Azure Service Bus messages processed in Delta Lake on Databricks with PySpark, loaded into Synapse and published back in near real time.</li>
+      <li>Designed and ran end-to-end ETL/ELT in Azure Data Factory and Databricks, curating pharmaceutical data from multiple sources into the data lake.</li>
+      <li>Implemented incremental MERGE upserts on lakehouse tables and partitioning that sped up queries and jobs.</li>
+      <li>Built real-time analytics with Azure Stream Analytics and Apache Kafka, and star and snowflake models in Synapse.</li>
+      <li>Automated pipeline monitoring and alerting, built reusable data-quality notebooks, and led encryption and access control for regulated health data.</li>
+      <li>Put machine learning models into production workflows and mentored junior data engineers.</li>
+    </ul>
+  </div>
+  <div class="flowline" aria-label="The pipeline I built"><span>Service Bus</span><i></i><span>Databricks · PySpark</span><i></i><span class="hot">Delta Lake</span><i></i><span>Synapse</span><i></i><span>Service Bus</span></div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.skills div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.skills h3{font-size:19px;margin-bottom:14px}
+.skills p{margin:0;color:var(--soft);line-height:1.9}
+.certs{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.certs span{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:500}
+.certs span b{font-family:"Space Grotesk",sans-serif;color:var(--pink)}
+@media(max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Toolkit</h2>
+  <p class="lead">From ingestion to insight: the platforms I ship on and the methods I model with.</p>
+  <div class="skills">
+    <div><h3>Azure and lakehouse</h3><p>Data Factory · Databricks · Synapse Analytics · Data Lake Storage · Delta Lake · Stream Analytics · Service Bus</p></div>
+    <div><h3>Big data and streaming</h3><p>Apache Spark · PySpark · Spark SQL · Apache Kafka · Hadoop · ETL / ELT · star and snowflake modelling</p></div>
+    <div><h3>Machine learning</h3><p>scikit-learn · XGBoost · PyTorch · TensorFlow / Keras · PyMC · SHAP · Gaussian processes · uncertainty quantification</p></div>
+    <div><h3>Engineering and BI</h3><p>Python · SQL · Git · Docker · Kubernetes · Jenkins · Azure DevOps · Power BI · Tableau</p></div>
+  </div>
+  <div class="certs"><span><b>DP-203</b>Azure Data Engineer Associate</span><span><b>PL-300</b>Power BI Data Analyst Associate</span><span><b>DP-900</b>Azure Data Fundamentals</span><span><b>AZ-900</b>Azure Fundamentals</span></div>
+</div></section>
+
+<style>
+#education{background:var(--card);border-block:1px solid var(--line)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.edu article{border-top:4px solid var(--ink);padding-top:18px}
+.edu h3{font-size:24px}
+.edu .where{color:var(--soft);margin:8px 0 16px}
+.edu .big{font:700 clamp(36px,4.5vw,52px)/1 "Space Grotesk",sans-serif;color:var(--pink)}
+.edu .big small{font:500 15px Inter,sans-serif;color:var(--soft);margin-left:8px}
+.edu p{margin:12px 0 0;color:var(--soft)}
+@media(max-width:720px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <p class="lead">A UK master's in cloud computing on top of an electronics and communication engineering degree.</p>
+  <div class="edu">
+    <article><h3>MSc Cloud Computing</h3><div class="where">University of Leicester, UK · 2024 – 2025</div><div class="big">Distinction</div><p>Individual research project 79.75%. Top module: AI for Space, 87.5%. Internet and Cloud Computing, Big Data and Predictive Analytics, Agile Cloud Automation, Service-Oriented Architectures.</p></article>
+    <article><h3>BTech Electronics and Communication</h3><div class="where">Bharath Institute of Higher Education and Research, Chennai · 2017 – 2021</div><div class="big">9.33<small>/ 10 CGPA, First Class</small></div><p>Computer communication and networks, digital signal processing, random processes, antennas and wave propagation, grid and cloud computing.</p></article>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--pink);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+#contact h2{font-size:clamp(34px,5vw,56px);color:#fff}
+#contact p{font-size:18px;max-width:46ch;margin:14px 0 0}
+.reach{display:grid;gap:10px}
+.reach a,.reach div{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px;padding:0 18px;border-radius:14px;background:rgba(6,34,46,.18);text-decoration:none;font-weight:600;overflow-wrap:anywhere}
+.reach small{font-weight:400;opacity:.85}
+.reach button{font:600 14px Inter,sans-serif;border:0;border-radius:999px;background:#fff;color:var(--deep);min-height:36px;padding:0 14px;cursor:pointer;flex:none}
+footer{background:var(--deep);color:#9fc2cf;font-size:14px;text-align:center;padding:22px 16px}
+@media(max-width:760px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div><h2>Let's build something reliable</h2><p>Open to fully funded PhD positions and Data Engineering roles across Europe, Australia, New Zealand and the USA.</p></div>
+  <div class="reach">
+    <div><span>sashi.7569334221@gmail.com</span><button type="button" id="copyMail">Copy</button></div>
+    <a href="https://www.linkedin.com/in/sasidhar-sure-184526390/"><span>LinkedIn</span><small>sasidhar-sure</small></a>
+    <a href="https://github.com/HappyLife2580/data-ai-portfolio"><span>GitHub portfolio</span><small>data-ai-portfolio</small></a>
+  </div>
+</div></section>
+<footer>© 2026 Sasidhar Sure · Milton Keynes, United Kingdom</footer>
+
+<script>
+{
+const R='https://github.com/HappyLife2580/data-ai-portfolio/tree/main/';
+const P=[
+ {big:1,t:'Uncertainty-aware energy efficiency',d:'Predicts the heating load of 768 buildings with 10 deterministic, probabilistic and Bayesian models, then checks how honest each model’s uncertainty is.',n:'R² 0.997',s:'Gaussian process on unseen buildings',tags:['Gaussian process','PyMC','Quantile regression','scikit-learn'],u:'energy-efficiency-uncertainty',
+  cov:[['Gaussian process',92.9,1],['Bayesian linear',87.7],['Linear quantile',87.0],['Boosting quantile',84.4]]},
+ {t:'Predictive maintenance',d:'Flags machine failures early from 10,000 sensor records where only 3.4% are failures, with SHAP explanations and a maintenance recommendation engine.',n:'86%',s:'of failures caught · ROC-AUC 0.985',tags:['XGBoost','SMOTE','SHAP'],u:'predictive-maintenance-xgboost'},
+ {t:'Network intrusion detection',d:'Random Forest, XGBoost, SVM, an LSTM and a stacked ensemble on CICIDS2017 and NSL-KDD, with leakage-controlled splits and a cross-dataset transfer test.',n:'99.6%',s:'accuracy on held-out CICIDS2017 traffic',tags:['XGBoost','LSTM','Keras Tuner','SHAP'],u:'network-intrusion-detection'},
+ {t:'UAV path-following benchmark',d:'Five guidance laws in a 1,000-run Monte Carlo simulation under wind. Found and fixed three undocumented bugs in the published benchmark.',n:'30%',s:'lower tracking error, Vector Field vs Carrot-Chasing',tags:['NumPy','SciPy','Monte Carlo','LQR'],u:'uav-path-following-guidance'},
+ {t:'Explainable crop disease detection',d:'A ResNet CNN against a Vision Transformer on 54,306 leaf images, explained with Grad-CAM and attention rollout, and tested on real-world photos.',n:'54,306',s:'PlantVillage images, 38 classes',tags:['PyTorch','Vision Transformer','Grad-CAM'],u:'crop-disease-vit-explainability'},
+ {t:'Sentinel-2 urbanisation',d:'Land-cover classification from 13-band satellite imagery using spectral indices and texture features, extended to urban change detection over Dubai.',n:'13 bands',s:'27,000 EuroSAT images, 10 classes',tags:['Sentinel-2','NDVI / NDBI','rasterio'],u:'sentinel2-landcover-urbanisation',w:1}
+];
+const tags=a=>'<div class="tags">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
+document.getElementById('projList').innerHTML=P.map(p=>p.big?
+ '<article class="big"><div><h3>'+p.t+'</h3><p style="margin:10px 0 14px">'+p.d+'</p><div class="num">'+p.n+'<small>'+p.s+'</small></div>'+tags(p.tags)+'<a class="go" href="'+R+p.u+'">Read the study and code</a></div>'+
+ '<div><p style="margin-bottom:12px;color:#dff1f7;font-weight:600">How often the 90% interval contained the truth</p><div class="cov">'+p.cov.map(c=>'<div class="'+(c[2]?'top':'')+'"><span>'+c[0]+'</span><i><b style="width:'+c[1]+'%"></b></i><em>'+c[1].toFixed(1)+'%</em></div>').join('')+'</div><p style="margin-top:10px;font-size:13px">Bayesian model uses a 95% interval.</p></div></article>':
+ '<article'+(p.w?' class="wide"':'')+'><h3>'+p.t+'</h3><p>'+p.d+'</p><div class="num">'+p.n+'<small>'+p.s+'</small></div>'+tags(p.tags)+'<a class="go" href="'+R+p.u+'">View on GitHub</a></article>').join('');
+const b=document.getElementById('copyMail');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('sashi.7569334221@gmail.com');b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>b.textContent='Copy',2000)});
+}
+</script>
+</body>
+</html>
